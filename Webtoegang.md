@@ -3,7 +3,8 @@ Als je het leuk vindt, kun je nu ook zelf verbinden met de wifi-module d.m.v. ee
 
 # Mogelijkheid 1.
 Log in op je eigen wifi-router en ga naar de pagina DHCP client list. Hoe dit precies gaat hangt af van je eigen router. Waarschijnlijk moet je ook het wachtwoord van je router invullen (zo niet, dan wordt het tijd je router met een wachtwoord te beveiligen). Bij mij (ik heb een icidu router) ziet dat er zo uit:
- 
+![Client list router](https://github.com/CharlesVanDen/Woordklok/blob/master/img/router.png)
+
 De client wier naam begint met ESP_ is degene die je moet hebben. Noteer hiervan het ip-adres, in dit geval 192.168.1.100 of 192.168.1.103 (ik heb er twee).
 
 # Mogelijkheid 2.
