@@ -14,9 +14,11 @@ Dit is het ip-adres van je pc. Het ip adres van de wifimodule zit waarschijnlijk
 
 # Mogelijkheid 3. 
 Prik de wifimodule in de adapter (de gele connector). (als je een jumper hebt gemonteerd om te kunnen programmeren, plaats die jumper niet). Steek de adapter in een usb poort van je pc. Start apparaatbeheer (windows toets  type “apparaatbeheer” en enter). 
+![Startmenu apparaatbeheer](https://github.com/CharlesVanDen/Woordklok/blob/master/img/apparaatbeheer.png)
  
 Het window Apparaatbeheer verschijnt. Klik op het > teken voor Poorten (COM &LPT). Achter “CH340” staat de com-poort: noteer COM3.
- 
+![Apparaatbeheer](https://github.com/CharlesVanDen/Woordklok/blob/master/img/apparaatbeheer2.png)
+
 Start nu een terminal-emulator-programma, bijvoorbeeld putty of de seriele monitor van Arduino (Arduinohulpmiddelenseriële monitor. Stel deze in op seriële communicatie, de genoteerde COM-poort (COM3) en een snelheid van 15200 b/s.
 Haal de ESP01 uit de gele connector (laat de ESP-adopter in de usb-poort zitten!) en steek hem er weer in. Een voorbeeld van wat je dan ziet:
 ‡#Äóngï‡#Äóngï‡#Äóngï
