@@ -36,6 +36,9 @@ Indien de ATMEGA nog niet is geprogrammeerd, doe dat dan nu d.m.v. een in-system
 
 Indien je een [u]oscillosoop [/u]bezit, kun je nu de signalen “Columns” meten. Verbind deze via een weerstand van 1k naar GND. Hier horen blokgolven op te staan met een frequentie van ongeveer 70Hz en een duty cycle van ongeveer 6%. Op de rows zul je geen signaal meten tenzij je deze via een weerstand met +6V verbindt. Bezit je geen oscilloscoop, ga dan naar http://www.marktplaats.nl en schaf zo’n ding aan voor enkele tientjes. 
 
+**Met ingang van december 2018 is de software voor de ESP01 uitgebreid met WifiManager en lever ik de ESP01 voorgeprogrammeerd. Het is niet langer nodig om de ESP01 opnieuw te programmeren om ssid(naam) en wachtwoord van je lokale wifi netwerk erin te zetten.**
+[[WifiManager]]
+
 Gebruik de ESP01 adapter met de gele connector (dus niet de ESP01 zelf) als [u]USB-naar-serieel-TTL[/u] omzetter (of gebruik een andere USB-naar-serieel-TTL adapter). Verbind de GND, RX(D) en TX(D) aansluiting van de adapter met de corresponderende aansluitingen op SV1. Voor de aansluitingen van de ESP01 en de adapter, zie de ESP01 cheat sheet https://adlerweb.deviantart.com/art/ESP8266-ESP-01-Module-Pinout-Diagram-Cheat-Sheet-575950438
 Verbind de USB-aansluiting met een PC. Start “Apparaatbeheer” op de pc (type windows-toets en type: “apparaatbeheer”) en noteer het com-poortnummer, bijvoorbeeld COM2. Start een terminal-emulator, zoals PUTTY. Stel deze in op “serieel”, 15200b/s en verbind deze met de genoteerde com-poort. Op het scherm moeten nu allerlei leesbare meldingen verschijnen. Als dat niet zo is, verwissel dan RXD en TXD.
 
