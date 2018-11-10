@@ -1,4 +1,4 @@
-OPTIONEEL DEEL - ALLEEN ALS JE HET LEUK VINDT.
+# OPTIONEEL DEEL - ALLEEN ALS JE HET LEUK VINDT.
 Als je het leuk vindt, kun je nu ook zelf verbinden met de wifi-module d.m.v. een browser. Hiertoe moet je eerst het ip-adres van de wifi-module achterhalen. Bijvoorbeeld 192.168.1.103. Ik werk nog aan software die het ip-adres toont op de woordklok zelf. Alternatieven op dit moment zijn:
 
 # Mogelijkheid 1.
@@ -11,7 +11,8 @@ Open een command window (windows toets  type “cmd”  klik op opdrachtpr
 IPv4 Address. . . . . . . . . . . : 192.168.1.10
 Dit is het ip-adres van je pc. Het ip adres van de wifimodule zit waarschijnlijk in dezelfde range, alleen het laatste getal is anders, dus bijvoorbeeld 192.168.1.11 (ieder getal tussen 1 en 254 is mogelijk).
 
-# Mogelijkheid 3. Prik de wifimodule in de adapter (de gele connector). (als je een jumper hebt gemonteerd om te kunnen programmeren, plaats die jumper niet). Steek de adapter in een usb poort van je pc. Start apparaatbeheer (windows toets  type “apparaatbeheer” en enter). 
+# Mogelijkheid 3. 
+Prik de wifimodule in de adapter (de gele connector). (als je een jumper hebt gemonteerd om te kunnen programmeren, plaats die jumper niet). Steek de adapter in een usb poort van je pc. Start apparaatbeheer (windows toets  type “apparaatbeheer” en enter). 
  
 Het window Apparaatbeheer verschijnt. Klik op het > teken voor Poorten (COM &LPT). Achter “CH340” staat de com-poort: noteer COM3.
  
