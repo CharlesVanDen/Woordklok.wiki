@@ -65,6 +65,7 @@ De klok geeft nu (na een animatie) weer “[u]het is twaalf uur[/u]”. Binnen e
 
 Als de klok op twaalf uur blijft staan en ook nog eens te langzaam loopt, dan loopt de ATMEGA mogelijk niet op de juiste cpu-snelheid. Dit kan veroorzaakt worden door het onjuist programmeren van de fuse bits van de ATMEGA, met name lfuse. Dan zou de oscillator van de ATMEGA wel eens niet middels het kristal van 16MHz werken, maar op de interne RC-oscillator op 1 of 8 MHz. Dan functioneert de communicatie met de ESP01 niet (die communicatie loopt dan ook 2 of 8 keer te langzaam).
 
-Achteraf [u]wijzigen [/u]van de firmware in de ESP01 gaat het makkelijkst als deze in een voetje is gesoldeerd. De belangrijkste aansluitingen zijn ook beschikbaar op SV1 en het zou ook mogelijk moeten zijn hem hierlangs te programmeren, maar dit heb ik niet uitgeprobeerd.
+Achteraf wijzigen van de firmware en van de fuse bits in de ATMEGA gaat via JP2. Dit heb ik getest met avrdude en usbasp en het werkt.
 
-Achteraf wijzigen van de firmware en van de fuse bits in de ATMEGA gaat via JP2. Dit heb ik wel uitgeprobeerd (met avrdude en usbasp) en werkt.
+Achteraf [u]wijzigen [/u]van de firmware in de ESP01 gaat het makkelijkst als deze in een voetje is gesoldeerd. De ESP01 kan dan worden uitgenomen en met behulp van de ESP01 adapter worden geprogrammeerd. Het nadeel van deze oplossing is dat het geheel daarmee dikker wordt dan wat past in de behuizing. De ESP01 steekt dan als het ware aan de achterkant een beetje daaruit. Daarom is er wat voor te zeggen om de ESP01 zonder voetje op de moederprint te solderen. Het is dan nog steeds mogelijk om achteraf de ESP01 te programmeren. Hoe dat moet, staat beschreven in [[Achteraf programmeren ESP01]].
+
