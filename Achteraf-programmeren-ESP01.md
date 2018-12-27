@@ -14,14 +14,14 @@ Benodigdheden:
 * twee jumpers (of twee korte kabeltjes female-female)
 * drie kabeltjes male-female
 * een usb kabel die past op de ESP01-adapter
-
+![Programmeren van de ESP01 in circuit](https://github.com/CharlesVanDen/Woordklok/blob/master/img/prg_esp_in_circuit.jpg)
 Stappen:
 * Schakel de voeding van de klok uit
-* Plaats een jumper over de aansluitingen GND en RESET van JP2
-* Plaats een jumper over de aansluitingen D0 en G van SV1
-* Verbind aansluiting G van SV1 met GND van de ESP01 adapter
-* Verbind aansluiting Rx van SV1 met RXD van de ESP01 adapter
-* Verbind aansluiting Tx van SV1 met TXD van de ESP01 adapter
+* Plaats een jumper over de aansluitingen GND en RESET van JP2 (roze in de afbeelding)
+* Plaats een jumper over de aansluitingen D0 en G van SV1 (roze in de afbeelding)
+* Verbind aansluiting G van SV1 met GND van de ESP01 adapter (zwart in de afbeelding)
+* Verbind aansluiting Rx van SV1 met RXD van de ESP01 adapter (rood in de afbeelding)
+* Verbind aansluiting Tx van SV1 met TXD van de ESP01 adapter (blauw in de afbeelding)
 * Schakel de voeding van de klok in
 * Verbind de ESP01 adapter met je computer d.m.v. een USB kabel
 * Check het compoortnummer van de ESP01 adapter met Apparaatbeheer (bijv. COM7)
