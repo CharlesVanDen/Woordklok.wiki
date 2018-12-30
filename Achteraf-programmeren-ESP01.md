@@ -29,6 +29,8 @@ Stappen:
 * Stel Arduino in op generic ESP8266 en het juiste poortnummer
 * Laad ESP01WifiManager.ino
 * Schets-> Upload
-
+* Schakel de voeding van de klok uit
+* Verwijder de jumpers en de kabeltjes
+* Schakel de klok weer in
 
 
