@@ -55,4 +55,4 @@ Hierin kun je een aantal eigenschappen aanpassen:
 
 Door drukken op de knop _Meer_ kun je informatie tonen die uit de ESP01 komt en informatie die uit de ATMEGA komt. Blijven de velden van de ATMEGA leeg, dan is de communicatie tussen ESP01 en ATMEGA gestoord.
 
-Meer mogelijkheden met de ESP01: [[Webtoegang]]
+Andere mogelijkheden om het ip-adres te achterhalen: [[Webtoegang]]
