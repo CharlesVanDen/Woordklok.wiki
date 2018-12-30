@@ -9,7 +9,7 @@ Hoe werkt het?
 1. WifiManager
 
 Nieuwe wifimodules (ESP01’s) zal ik kant en klaar verkopen, zodat je dit niet zelf hoeft te doen.
-*	Sluit de Woordklok aan. Deze begint bij 12:00 en neemt nog niet automatisch de juiste tijd aan.
+*	Sluit de Woordklok aan. Deze begint bij 2:00 en neemt nog niet automatisch de juiste tijd aan.
 *	Neem je smartphone of tablet. Schakel Wifi in en mobiele data uit.
 *	Scan Wifi netwerken
 *	Verbind met het netwerk “WoordklokSetup”
@@ -41,7 +41,7 @@ Nieuwe wifimodules (ESP01’s) zal ik kant en klaar verkopen, zodat je dit niet 
 > If it fails reconnect to AP to try again
 * Ga nu op je smartphone/tablet weer naar het scherm met de wifi netwerken en verbind met je eigen netwerk (mogelijk gaat dit automatisch)
 * De Wifi module maakt nu automatisch verbinding en zal de tijd van internet ophalen.
-* Het ip-adres (bijvoorbeeld 192.168.1.10) wordt getoond op de klok. Noteer dit ip-adres
+* Het ip-adres (bijvoorbeeld 192.168.1.10) wordt getoond op de klok (zie https://youtu.be/BpBFn-LmCLk). Noteer dit ip-adres
 * Ga met een browser naar het ip-adres, bijvoorbeeld: http://192.168.1.10
 * Het volgende scherm wordt getoond:
 ![Browserscherm](https://github.com/CharlesVanDen/Woordklok/blob/master/img/Browserscherm%20Woordklok.png)
