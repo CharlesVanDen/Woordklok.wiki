@@ -39,7 +39,20 @@ Nieuwe wifimodules (ESP01’s) zal ik kant en klaar verkopen, zodat je dit niet 
 > Trying to connect ESP to network
 
 > If it fails reconnect to AP to try again
-*	Ga nu op je smartphone/tablet weer naar het scherm met de wifi netwerken en verbind met je eigen netwerk (mogelijk gaat dit automatisch)
-*	De Wifi module maakt nu automatisch verbinding en zal de tijd van internet ophalen. 
+* Ga nu op je smartphone/tablet weer naar het scherm met de wifi netwerken en verbind met je eigen netwerk (mogelijk gaat dit automatisch)
+* De Wifi module maakt nu automatisch verbinding en zal de tijd van internet ophalen.
+* Het ip-adres (bijvoorbeeld 192.168.1.10) wordt getoond op de klok. Noteer dit ip-adres
+* Ga met een browser naar het ip-adres, bijvoorbeeld: http://192.168.1.10
+* Het volgende scherm wordt getoond:
+![Browserscherm](https://github.com/CharlesVanDen/Woordklok/blob/master/img/Browserscherm%20Woordklok.png)
+Hierin kun je een aantal eigenschappen aanpassen:
+* Animatiestijl
+* Animatiesnelheid
+* Tijdzone (1 voor Nederland)
+* Zomertijdfunctie aan/uitschakelen
+* Helderheid (handmatig instellen of automatisch)
+* Vijfminutenstijl (de klok kan de tijd afronden op vijf minuten)
+
+Door drukken op de knop _Meer_ kun je informatie tonen die uit de ESP01 komt en informatie die uit de ATMEGA komt. Blijven de velden van de ATMEGA leeg, dan is de communicatie tussen ESP01 en ATMEGA gestoord.
 
 Meer mogelijkheden met de ESP01: [[Webtoegang]]
