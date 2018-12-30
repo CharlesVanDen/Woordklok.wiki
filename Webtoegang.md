@@ -1,5 +1,6 @@
-# OPTIONEEL DEEL - ALLEEN ALS JE HET LEUK VINDT.
-Als je het leuk vindt, kun je nu ook zelf verbinden met de wifi-module d.m.v. een browser. Hiertoe moet je eerst het ip-adres van de wifi-module achterhalen. Bijvoorbeeld 192.168.1.103. Ik werk nog aan software die het ip-adres toont op de woordklok zelf. Alternatieven op dit moment zijn:
+# Alternatieven om het ip-adres van de woordklok te achterhalen.
+
+Om via een webbrowser de instellingen van de woordklok aan te passen, moet je eerst het ip-adres van de woordklok weten, bijvoorbeeld 192.168.1.8. De 2.0 versie van de software (dec 2018) toont kort na het opstarten het ip-adres op de woordklok zelf. Mocht dat niet werken, dan kun je een van onderstaande methodes gebruiken.
 
 # Mogelijkheid 1.
 Log in op je eigen wifi-router en ga naar de pagina DHCP client list. Hoe dit precies gaat hangt af van je eigen router. Waarschijnlijk moet je ook het wachtwoord van je router invullen (zo niet, dan wordt het tijd je router met een wachtwoord te beveiligen). Bij mij (ik heb een icidu router) ziet dat er zo uit:
