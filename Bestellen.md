@@ -19,11 +19,9 @@ Verzendkosten binnen Nederland:
 - voeding+bouwpakket: dpd: 4,50(servicepunt)/6,50(thuis)
 
 Verzendkosten België:
-- enkele pcb: 1,45
-- bouwpakket: 4,35
-- voeding+bouwpakket: postnl: 13,00
-- voeding+bouwpakket: dhlparcel: 10,90
-- voeding+bouwpakket: dpd: 11,75
+- pcb, bouwpakket of voeding+bouwpakket: postnl: 13,00
+- dhlparcel: 10,90
+- dpd: 11,75
 
 CONTACT
 Stuur een meel naar woordklok apenstaartje vanden punt eu met je vraag of bestelling
