@@ -1,3 +1,5 @@
+Update najaar 2020: Ik heb weer iemand blij kunnen maken met twee werkende klokken. Ook heb ik een software update voor de ESP, waarin een probleempje gefixt wordt waardoor de klok soms onterecht kortstondig op 7:28 komt te staan.
+
 Update december 2019:
 Met de kerstvakantie in zicht merk ik dat de vraag naar de alternatieve besturingsprint weer wat aanzwelt. Ik heb nog steeds pcb's, voedingen en onderdelen op voorraad, hoewel de voorraad ESP01's begint te slinken. Ik zal er weer eens wat op voorraad bestellen, anders moet ik ze gaan kannibaliseren van andere projecten...
 
