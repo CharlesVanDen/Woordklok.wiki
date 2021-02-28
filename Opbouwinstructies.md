@@ -1,4 +1,4 @@
-[b]Opbouw-instructies Alternatieve besturingsprint voor de WoordKlok[/b]
+**Opbouw-instructies Alternatieve besturingsprint voor de WoordKlok**
 
 **Firmware voor de ATMEGA compileren**
 (Ik lever de ATMEGA voorgeprogrammeerd, dus dit mag je overslaan)
