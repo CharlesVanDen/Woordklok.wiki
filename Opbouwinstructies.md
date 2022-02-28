@@ -1,5 +1,9 @@
 **Opbouw-instructies Alternatieve besturingsprint voor de WoordKlok**
 
+De instructies voor de mechanische opbouw (LED's plaatsen, magneten plaatsen, enz), staan in de oorspronkelijke handleiding uit 2016: [Handleiding](https://github.com/CharlesVanDen/Woordklok/blob/72054a7d46afee45573b4c2b9ef507fee414a542/woordklok%20concept%20handleiding.pdf). Tips:
+* na het schilderen de gaatjes opnieuw boren met een boortje van 4.9mm
+* plaats voor het kunststof scherm twee lagen bakpapier als _diffuser_.
+
 **Firmware voor de ATMEGA compileren**
 (Ik lever de ATMEGA voorgeprogrammeerd, dus dit mag je overslaan)
 Download Atmel Studio van https://www.microchip.com/mplab/avr-support/atmel-studio-7  en installeer het. Creëer een nieuw project genaamd WoordKlokCharles. Kies voor de programmeertaal c en voor de microcontroller ATMEGA88 of ATMEGA328 (afhankelijk van welke je wilt gebruiken). Er verschijnt een template met enkele regels c-code. Vervang deze code door gedownloade c-code van de WoordKlokCharles. Compileer het project. Indien er geen fouten zijn, ontstaat er een hex-file in de Debug directory onder de directory van het project.
