@@ -12,8 +12,8 @@ Nieuwe wifimodules (ESP01’s) zal ik kant en klaar verkopen, zodat je dit niet 
 *	Sluit de Woordklok aan. Deze begint bij 2:00 en neemt nog niet automatisch de juiste tijd aan.
 *	Neem je smartphone of tablet. Schakel Wifi in en mobiele data uit.
 *	Scan Wifi netwerken
-*	Verbind met het netwerk “WoordklokSetup”
-*	Voor het wachtwoord in: woordklokcharles
+*	Verbind met het netwerk (SSID) “WoordklokSetup” of iets dergelijks
+*	Voor het wachtwoord in: woordklokcharles of het is gelijk aan de SSID
 *	Je krijgt mogelijk een melding “verbonden, geen Internet” of “Internet niet beschikbaar”. Negeer die melding.
 *	Ga naar http://192.168.4.1
 *	Het volgende scherm verschijnt:
