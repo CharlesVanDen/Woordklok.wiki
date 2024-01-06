@@ -19,13 +19,13 @@ Indien je een [u]oscillosoop [/u]bezit, kun je nu de signalen “Columns” mete
 
 TIP voor het plaatsen van de ESP01 op een voetje. Je zult merken dat als je de ESP01 op het voetje plaatst, het geheel eigenlijk te dik is om netjes te passen binnen het frame. Je kunt dit als volgt oplossen. Haal de ESP01 uit het voetje. Je ziet dat de 8-polige aansluitplug van de ESP01 bestaat uit 8 koperen pennetjes in een stukje plastic. Verwijder het plastic met een schroevendraaier of een mes o.i.d. Verkort daarna de metalen pennetjes met een kniptang allemaal een stukje (3mm). Plaats de ESP01 weer op de print. Het geheel is nu 3mm minder dik en past beter in het houten frame. N.B. probeer niet het plastic te verwijderen van de (female) connector op de besturingsprint, dat gaat niet.
 
-Plaats de pcb in het houten frame en zet hem met twee moertjes vast. LED’s aansluiten zoals getoond in het word-document. Let op de aansluitingen van de hoek-LED’s. Er blijft één ongebruikte “row” over (voor uitbreidingen?). LDR aansluiten op de aansluitingen “sensor”.
+Plaats de pcb in het houten frame en zet hem met twee moertjes vast. De twee koperen boutjes aan de linkerkant blijven ongebruikt. Laat deze wel zitten (met de moertjes erop) i.v.m. de gewichtsverdeling (anders gaat je klok misschien scheef hangen). LED’s aansluiten zoals getoond in het word-document. Let op de aansluitingen van de hoek-LED’s. Er blijft één ongebruikte “row” over (voor uitbreidingen?). LDR aansluiten op de aansluitingen “sensor”.
 
 Sluit een 6V gestabiliseerde DC voedingsbron aan op de aansluitingen +6V en GND. Let op de polariteit.
 
 De klok geeft nu (na een animatie) weer “[u]het is twaalf uur[/u]”. Binnen enkele seconden (maximaal 1 minuut) moet hij de juiste tijd weergeven. Als dit niet gebeurt, de signalen op TXD en RXD monitoren met de USB-naar-serieel-TTL adapter/ESP01 adapter. Gebruik alleen de RXD aansluiting van de USB-naar-serieel-TTL adapter en verbind deze beurtelings met de TXD en de RXD aansluitingen van SV1.
 
-Als de klok op twaalf uur blijft staan en ook nog eens te langzaam loopt, dan loopt de ATMEGA mogelijk niet op de juiste cpu-snelheid. Dit kan veroorzaakt worden door het onjuist programmeren van de fuse bits van de ATMEGA, met name lfuse. Dan zou de oscillator van de ATMEGA wel eens niet middels het kristal van 16MHz werken, maar op de interne RC-oscillator op 1 of 8 MHz. Dan functioneert de communicatie met de ESP01 niet (die communicatie loopt dan ook 2 of 8 keer te langzaam).
+Als de klok op twee uur blijft staan en/of superlangzaam loopt, dan loopt de ATMEGA mogelijk niet op de juiste cpu-snelheid. Dit kan veroorzaakt worden door het onjuist programmeren van de fuse bits van de ATMEGA, met name lfuse. Dan zou de oscillator van de ATMEGA wel eens niet middels het kristal van 16MHz werken, maar op de interne RC-oscillator op 1 of 8 MHz. Dan functioneert de communicatie met de ESP01 niet (die communicatie loopt dan ook 2 of 8 keer te langzaam).
 
 **Firmware voor de ATMEGA compileren en flashen**
 (Ik lever de ATMEGA voorgeprogrammeerd, dus dit mag je overslaan)
@@ -35,7 +35,7 @@ Indien je een programmer bezit waar je de ATMEGA in kunt steken, plaats dan de A
 Programmeren kan vanuit Atmel Studio of d.m.v. het programma avrdude. Het programmeren kan ook later nog gebeuren d.m.v. een in-system-programmer (ISP). 
 
 **Avrdude** http://savannah.nongnu.org/projects/avrdude/
-Voor het gebruik van avrdude/usbasp moet je meen ik een niet gesignede driver gebruiken. Windows 10 verzet zich tegen het gebruik van ongesignede drivers maar met enige moeite is dat wel te doen (zie bijv. https://www.howtogeek.com/167723/how-to-disable-driver-signature-verification-on-64-bit-windows-8.1-so-that-you-can-install-unsigned-drivers/). Je kunt ook een Arduino gebruiken als ISP, dit is bijv. beschreven op https://www.arduino.cc/en/Tutorial/ArduinoISP 
+Voor het gebruik van avrdude/usbasp moet je meen ik een niet gesignede driver gebruiken. Windows 10/11 verzet zich tegen het gebruik van ongesignede drivers maar met enige moeite is dat wel te doen (zie bijv. https://www.howtogeek.com/167723/how-to-disable-driver-signature-verification-on-64-bit-windows-8.1-so-that-you-can-install-unsigned-drivers/). Je kunt ook een Arduino gebruiken als ISP, dit is bijv. beschreven op https://www.arduino.cc/en/Tutorial/ArduinoISP 
 
 Voorbeeld van het programmeren met avrdude, een usbasp programmer en een DOS-box:
 avrdude -c usbasp -p ATMEGA328 --B 8 -U flash:w:WoordKlokCharles.hex
@@ -59,7 +59,7 @@ De lfuse is in dit geval 0x66 (99 is de CRC controle). Dat zou F7 moeten worden.
 
 Achteraf wijzigen van de firmware en van de fuse bits in de ATMEGA gaat via JP2. Dit heb ik getest met avrdude en usbasp en het werkt.
 
-Opemerking: als je zelf de onderdelen inkoopt, koop dan geen ATMEGA328 die al is geflasht met Arduino. Deze bevatten een bootloader die we niet gebruiken in de woordklok. Bovendien zijn deze beschermd tegen herprogrammeren. Die bescherming is er wel weer af te halen, maar het is onnodig gedoe.
+Opmerking: als je zelf de onderdelen inkoopt, koop dan geen ATMEGA328 die al is geflasht met Arduino. Deze bevatten een bootloader die we niet gebruiken in de woordklok. Bovendien zijn deze beschermd tegen herprogrammeren. Die bescherming is er wel weer af te halen, maar het is onnodig gedoe.
 
 **De software voor de ESP01 compileren en flashen**
 Firmware voor de ESP01 compileren. Ik lever de ESP01 voorgeprogrammeerd, dus dit mag je overslaan. 
