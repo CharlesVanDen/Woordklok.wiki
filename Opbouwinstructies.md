@@ -17,6 +17,8 @@ Indien je een [u]oscillosoop [/u]bezit, kun je nu de signalen “Columns” mete
 
 **Plaats de ESP01** op de pcb. Liefst met een voetje als dat past qua hoogte binnen het houten frame. Op de allereerste versie van de print  ontbraken twee weerstanden van 10k op de pcb. Voeg deze weerstanden op de achterkant van de pcb toe. Het gaat om twee weerstand tussen de aansluitingen van de ESP01, namelijk een weerstand tussen GPIO0 en VCC (3,3V) en een weerstand tussen GPIO2 en VCC (3,3V). Zie de ESP01 cheat sheet voor de aansluitingen. Op de huidige prints is dit niet van toepassing, daar zitten de weerstanden gewoon op.
 
+TIP voor het plaatsen van de ESP01 op een voetje. Je zult merken dat als je de ESP01 op het voetje plaatst, het geheel eigenlijk te dik is om netjes te passen binnen het frame. Je kunt dit als volgt oplossen. Haal de ESP01 uit het voetje. Je ziet dat de 8-polige aansluitplug van de ESP01 bestaat uit 8 koperen pennetjes in een stukje plastic. Verwijder het plastic met een schroevendraaier of een mes o.i.d. Verkort daarna de metalen pennetjes met een kniptang allemaal een stukje (3mm). Plaats de ESP01 weer op de print. Het geheel is nu 3mm minder dik en past beter in het houten frame. N.B. probeer niet het plastic te verwijderen van de (female) connector op de besturingsprint, dat gaat niet.
+
 Plaats de pcb in het houten frame en zet hem met twee moertjes vast. LED’s aansluiten zoals getoond in het word-document. Let op de aansluitingen van de hoek-LED’s. Er blijft één ongebruikte “row” over (voor uitbreidingen?). LDR aansluiten op de aansluitingen “sensor”.
 
 Sluit een 6V gestabiliseerde DC voedingsbron aan op de aansluitingen +6V en GND. Let op de polariteit.
