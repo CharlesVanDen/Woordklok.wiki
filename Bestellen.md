@@ -15,7 +15,7 @@ De prijzen (in € per 2026):
 
 Verzendkosten binnen Nederland:
 - enkele pcb: 4,40
-- bouwpakket: 4,25
+- bouwpakket: 4,40
 - voeding+bouwpakket: postnl: 5,85(thuis, met t&t)
 - voeding+bouwpakket: dhlparcel: 3,85(servicepunt)
 
