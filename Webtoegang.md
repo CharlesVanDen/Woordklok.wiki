@@ -9,12 +9,12 @@ Log in op je eigen wifi-router en ga naar de pagina DHCP client list. Hoe dit pr
 De client wier naam begint met ESP_ is degene die je moet hebben. Noteer hiervan het ip-adres, in dit geval 192.168.1.100 of 192.168.1.103 (ik heb er twee).
 
 # Mogelijkheid 2.
-Open een command window (windows toets  type “cmd”  klik op opdrachtprompt) op een pc die aan hetzelfde netwerk hangt. Type: ipconfig en druk op Enter. Zoek naar de regel 
+Open een command window (windows toets ⊞ type “cmd” ⇒ klik op opdrachtprompt) op een pc die aan hetzelfde netwerk hangt. Type: ipconfig en druk op Enter. Zoek naar de regel 
 IPv4 Address. . . . . . . . . . . : 192.168.1.10
 Dit is het ip-adres van je pc. Het ip adres van de wifimodule zit waarschijnlijk in dezelfde range, alleen het laatste getal is anders, dus bijvoorbeeld 192.168.1.11 (ieder getal tussen 1 en 254 is mogelijk).
 
 # Mogelijkheid 3. 
-Prik de wifimodule in de adapter (de gele connector). (als je een jumper hebt gemonteerd om te kunnen programmeren, plaats die jumper niet). Steek de adapter in een usb poort van je pc. Start apparaatbeheer (windows toets  type “apparaatbeheer” en enter). 
+Prik de wifimodule in de adapter (de gele connector). (als je een jumper hebt gemonteerd om te kunnen programmeren, plaats die jumper niet). Steek de adapter in een usb poort van je pc. Start apparaatbeheer (windows toets ⊞ type “apparaatbeheer” en enter). 
 ![Startmenu apparaatbeheer](https://github.com/CharlesVanDen/Woordklok/blob/master/img/apparaatbeheer.png)
  
 Het window Apparaatbeheer verschijnt. Klik op het > teken voor Poorten (COM &LPT). Achter “CH340” staat de com-poort: noteer COM3.
@@ -59,7 +59,7 @@ Hierin zie je het ip-adres: 192.168.104
 
 # Mogelijkheid 4.
 Via het multicast domain name system (mdns). De locale domeinnaam is: woordklok.local.
-Dit werkt helaas alleen op OSX, Linux en iOS. Op Windows alleen als je er software voor installeert. Wordt niet ondersteund door Android. Zie https://stackoverflow.com/questions/23624525/standard-mdns-service-on-windows
+Dit werkt helaas alleen op OSX, Linux en iOS. Op Windows alleen als je er software voor installeert. Wordt niet ondersteund door Android. Zie https://stackoverflow.com/questions/23624525/standard-mdns-service-on-windows UPDATE: Dit werkt tegenwoordig ook op Windows 11! Ga via een browser naar http://woordklok.local en druk op de knop More om het ip-adres van de woordklok te zien (dat je in feite niet meer nodig hebt omdat je er nu met http://woordklok.local kunt komen).
 
 # Inloggen op de woordklok
 Ga nu naar een browser en type in: http://192.168.1.104
