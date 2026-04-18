@@ -15,6 +15,7 @@ Dit is het ip-adres van je pc. Het ip adres van de wifimodule zit waarschijnlijk
 
 # Mogelijkheid 3. 
 Prik de wifimodule in de adapter (de gele connector). (als je een jumper hebt gemonteerd om te kunnen programmeren, plaats die jumper niet). Steek de adapter in een usb poort van je pc. Start apparaatbeheer (windows toets ⊞ type “apparaatbeheer” en enter). 
+
 ![Startmenu apparaatbeheer](https://github.com/CharlesVanDen/Woordklok/blob/master/img/apparaatbeheer.png)
  
 Het window Apparaatbeheer verschijnt. Klik op het > teken voor Poorten (COM &LPT). Achter “CH340” staat de com-poort: noteer COM3.
@@ -63,19 +64,12 @@ Dit werkt helaas alleen op OSX, Linux en iOS. Op Windows alleen als je er softwa
 
 # Inloggen op de woordklok
 Ga nu naar een browser en type in: http://192.168.1.104
-Je ziet dan:
-It is now: 2018-11-09T20:16Z
-Last NTP time: 2018-11-09T20:14Z
-First NTP time: 2018-11-09T20:14Z
-Number of NTP calls: 2
-Number of NTP successes: 1
+Je ziet dan bijvoorbeeld:
 
-Dit is output die rechtstreeks uit de wifi module komt
+![Woordklok webpagina](https://github.com/CharlesVanDen/Woordklok/blob/master/img/woordklokwebpage.png)
+
 Type in: http://192.168.1.104/status
-Nu gaat de wifi module aan de woordklok vragen wat de status is. Die software moet nog gemaakt worden, dus nu krijg je te zien:
-Klok antwoordt niet
+Nu gaat de wifi module aan de ATMEGA van de woordklok vragen wat de status is. Die antwoordt dan bijvoorbeeld met:
 
-Ideeën voor uitbreiding:
--	Het veranderen van de animatie (uitzetten, snelheid aanpassen, etc.)
--	Tijdzone instellen
--	Zomertijd aan/uitzetten
+{"ver":"2.0","ti":"2026-04-18T11:11:39+0200","ip":"192.168.178.96","anistl":1,"anisp":161,"zone":1,"dst":1,"dste":1,"bri":"a","five":0}
+
